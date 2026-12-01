@@ -1,0 +1,1 @@
+﻿DISCOUNT_VIP = 0.8
